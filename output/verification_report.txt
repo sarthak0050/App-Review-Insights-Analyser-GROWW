@@ -1,18 +1,18 @@
 GROWW Weekly Review Pulse - verification report
-generated: 2026-11-23T17:56:25.818640
+generated: 2026-12-07T19:04:01.300834
 input: data/reviews_all.csv
 ------------------------------------------------------------
-[             PASS] data loaded: 894 reviews; columns=['rating', 'title', 'text', 'date', 'platform']
+[             PASS] data loaded: 895 reviews; columns=['rating', 'title', 'text', 'date', 'platform']
 [             PASS] ratings 1-5: all ratings in range
 [             PASS] PII sweep: no PII regex hits in title/text
 [             PASS] theme legend: 6 themes used (Unclassified is the explicit no-match bucket, not a 6th theme); rule-only classification here, Apps Script adds the LLM fallback
-[             PASS] top-3 priority: Customer Support (count 56, avg 2.77, score 181.0); Withdrawals & Funds (count 57, avg 2.84, score 180.0); Order Execution (count 49, avg 2.76, score 159.0)
-[             PASS] quote exact-substring: Customer Support: 'The App maybe good but the customer support is the worst. Ju'
-[             PASS] quote exact-substring: Withdrawals & Funds: 'Pathetic experience, Investing in US stocks through Groww, T'
-[             PASS] quote exact-substring: Order Execution: 'Line that make you perfect broker is : Groww starts Cash/Mar'
+[             PASS] top-3 priority: Customer Support (count 60, avg 2.6, score 204.0); Withdrawals & Funds (count 56, avg 2.96, score 170.0); Order Execution (count 46, avg 2.7, score 152.0)
+[             PASS] quote exact-substring: Customer Support: 'For addressing basic queries also they are holding time cust'
+[             PASS] quote exact-substring: Withdrawals & Funds: 'It’s best app to invest and never expect any return. I tried'
+[             PASS] quote exact-substring: Order Execution: 'If u trade on this app u surely made loss and your real time'
 [             PASS] quote coverage: all 3 top-theme quotes verified verbatim
-[             PASS] source coverage: {'App Store': 494, 'Play Store': 400}
-[             PASS] note word count: 177 words <= 250 (counted from rendered note text)
+[             PASS] source coverage: {'App Store': 495, 'Play Store': 400}
+[             PASS] note word count: 170 words <= 250 (counted from rendered note text)
 [             PASS] note PII sweep: no PII regex hits in note ('note from dashboard_data.json')
 [             PASS] note contains quotes: all 3 top-3 quotes verbatim in note AND in a real review
 [             PASS] note disclosure: coverage disclosure line present in note

@@ -1,21 +1,21 @@
 {
   "app": "GROWW",
-  "generated_at": "2026-11-23T17:56:25",
-  "source_count": 894,
+  "generated_at": "2026-12-07T19:04:01",
+  "source_count": 895,
   "source_breakdown": {
-    "App Store": 494,
+    "App Store": 495,
     "Play Store": 400
   },
   "date_range": {
     "min": "2026-09-03",
-    "max": "2026-11-22"
+    "max": "2026-12-06"
   },
-  "avg_rating": 4.21,
-  "unclassified": 685,
+  "avg_rating": 4.15,
+  "unclassified": 679,
   "coverage": {
-    "total": 894,
-    "classified": 209,
-    "unclassified": 685
+    "total": 895,
+    "classified": 216,
+    "unclassified": 679
   },
   "legend": [
     "App Stability",
@@ -27,45 +27,45 @@
   "themes": [
     {
       "theme": "Customer Support",
-      "count": 56,
-      "avg_rating": 2.77,
-      "priority_score": 181.0,
+      "count": 60,
+      "avg_rating": 2.6,
+      "priority_score": 204.0,
       "rank": 1,
-      "top_quote": "The App maybe good but the customer support is the worst. Just pray you never have to contact them. They give the same automated responses which is really frustrating.",
+      "top_quote": "For addressing basic queries also they are holding time customer in calls for way too much time.",
       "top_quote_rating": 1
     },
     {
       "theme": "Withdrawals & Funds",
-      "count": 57,
-      "avg_rating": 2.84,
-      "priority_score": 180.0,
+      "count": 56,
+      "avg_rating": 2.96,
+      "priority_score": 170.0,
       "rank": 2,
-      "top_quote": "Pathetic experience, Investing in US stocks through Groww, There are lots of delay in fund transfer, even after multiple verification. Worst experience, I",
+      "top_quote": "It’s best app to invest and never expect any return. I tried to withdraw my INR 50,000 but this app sucked it all up.",
       "top_quote_rating": 1
     },
     {
       "theme": "Order Execution",
-      "count": 49,
-      "avg_rating": 2.76,
-      "priority_score": 159.0,
+      "count": 46,
+      "avg_rating": 2.7,
+      "priority_score": 152.0,
       "rank": 3,
-      "top_quote": "Line that make you perfect broker is : Groww starts Cash/Margin Shortfall Charges for F&O Sell Trades. There is nothing free zerodha is best",
+      "top_quote": "If u trade on this app u surely made loss and your real time trading data shared to big players so you make loss and they can earn",
       "top_quote_rating": 1
     },
     {
       "theme": "App Stability",
-      "count": 38,
-      "avg_rating": 2.53,
-      "priority_score": 132.0,
+      "count": 41,
+      "avg_rating": 2.8,
+      "priority_score": 131.0,
       "rank": 4,
-      "top_quote": "Most of the time when I open it shows error stating something went wrong pls try later. Facing this issue since so long",
+      "top_quote": "Today i faced issue that no charged were moving live they were stucked and needed reload and refresh from movement due to this i faced lossess in trade",
       "top_quote_rating": 1
     },
     {
       "theme": "Account & Security",
-      "count": 9,
-      "avg_rating": 2.67,
-      "priority_score": 30.0,
+      "count": 13,
+      "avg_rating": 2.62,
+      "priority_score": 44.0,
       "rank": 5,
       "top_quote": "Tpin verification problem again and again No solution",
       "top_quote_rating": 1
@@ -74,35 +74,35 @@
   "top3": [
     {
       "theme": "Customer Support",
-      "count": 56,
-      "avg_rating": 2.77,
-      "priority_score": 181.0,
+      "count": 60,
+      "avg_rating": 2.6,
+      "priority_score": 204.0,
       "rank": 1,
-      "top_quote": "The App maybe good but the customer support is the worst. Just pray you never have to contact them. They give the same automated responses which is really frustrating.",
+      "top_quote": "For addressing basic queries also they are holding time customer in calls for way too much time.",
       "top_quote_rating": 1
     },
     {
       "theme": "Withdrawals & Funds",
-      "count": 57,
-      "avg_rating": 2.84,
-      "priority_score": 180.0,
+      "count": 56,
+      "avg_rating": 2.96,
+      "priority_score": 170.0,
       "rank": 2,
-      "top_quote": "Pathetic experience, Investing in US stocks through Groww, There are lots of delay in fund transfer, even after multiple verification. Worst experience, I",
+      "top_quote": "It’s best app to invest and never expect any return. I tried to withdraw my INR 50,000 but this app sucked it all up.",
       "top_quote_rating": 1
     },
     {
       "theme": "Order Execution",
-      "count": 49,
-      "avg_rating": 2.76,
-      "priority_score": 159.0,
+      "count": 46,
+      "avg_rating": 2.7,
+      "priority_score": 152.0,
       "rank": 3,
-      "top_quote": "Line that make you perfect broker is : Groww starts Cash/Margin Shortfall Charges for F&O Sell Trades. There is nothing free zerodha is best",
+      "top_quote": "If u trade on this app u surely made loss and your real time trading data shared to big players so you make loss and they can earn",
       "top_quote_rating": 1
     }
   ],
   "note": {
-    "text": "WEEKLY REVIEW PULSE - GROWW\nPreview: Customer Support, Withdrawals & Funds, Order Execution dominate the week's signal; ranked themes below.\n1. Customer Support (56 reviews, ~2.77/5): \"The App maybe good but the customer support is the worst. Just pray you never have to contact them. They give the same automated responses which is really frustrating.\" - lowest-rated review in this theme. Action: prioritise investigation into Customer Support this week.\n2. Withdrawals & Funds (57 reviews, ~2.84/5): \"Pathetic experience, Investing in US stocks through Groww, There are lots of delay in fund transfer, even after multiple verification. Worst experience, I\" - lowest-rated review in this theme. Action: prioritise investigation into Withdrawals & Funds this week.\n3. Order Execution (49 reviews, ~2.76/5): \"Line that make you perfect broker is : Groww starts Cash/Margin Shortfall Charges for F&O Sell Trades. There is nothing free zerodha is best\" - lowest-rated review in this theme. Action: prioritise investigation into Order Execution this week.\nSignal basis: themes drawn from 209 of 894 reviews; 685 no-signal reviews (largely one-line praise) sit outside the legend.",
-    "word_count": 177,
+    "text": "WEEKLY REVIEW PULSE - GROWW\nPreview: Customer Support, Withdrawals & Funds, Order Execution dominate the week's signal; ranked themes below.\n1. Customer Support (60 reviews, ~2.6/5): \"For addressing basic queries also they are holding time customer in calls for way too much time.\" - lowest-rated review in this theme. Action: prioritise investigation into Customer Support this week.\n2. Withdrawals & Funds (56 reviews, ~2.96/5): \"It’s best app to invest and never expect any return. I tried to withdraw my INR 50,000 but this app sucked it all up.\" - lowest-rated review in this theme. Action: prioritise investigation into Withdrawals & Funds this week.\n3. Order Execution (46 reviews, ~2.7/5): \"If u trade on this app u surely made loss and your real time trading data shared to big players so you make loss and they can earn\" - lowest-rated review in this theme. Action: prioritise investigation into Order Execution this week.\nSignal basis: themes drawn from 216 of 895 reviews; 679 no-signal reviews (largely one-line praise) sit outside the legend.",
+    "word_count": 170,
     "is_preview": true,
     "note_limitation": "Deterministic preview — click Generate weekly note for the Gemini note, Generate email draft for the digest email."
   },
@@ -112,6 +112,262 @@
     "Prioritise investigation into Order Execution this week."
   ],
   "reviews": [
+    {
+      "date": "2026-12-04",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Worst service",
+      "text": "For addressing basic queries also they are holding time customer in calls for way too much time.",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Groww not optimised for ipads",
+      "text": "Why groww not optimised for ipad ?",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Worst UI I have ever seen in my life, and I’m a software dev…",
+      "text": "Please improve the hi for iPad",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "App Store",
+      "rating": 2,
+      "title": "Showing the stock manipulated prices and market original prices are not showing",
+      "text": "The app is deceiving the customer by delaying the stock price showing it different and projecting the result according to it but we have a different result altogether.",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "App Store",
+      "rating": 5,
+      "title": "Improvements expecting from your side",
+      "text": "Full screen for ipad and widgets on screen for having glance on profit and losses for both equity and stocks.",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "App Store",
+      "rating": 4,
+      "title": "Bring iOS Widgets to Groww!",
+      "text": "Groww has a great investing experience, but I would love to see more iOS integration, especially interactive home screen widgets. Please consider introducing widgets that display live portfolio value, daily profit/loss, market movements, watchlist updates and individual stock performance without having to open the app. A clean, premium and customisable widget experience would make Groww even more convenient for everyday investors. It would be great to see Groww take this step in a future update!",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "App Store",
+      "rating": 4,
+      "title": "Great app!",
+      "text": "App is great overall but one key UI feature missing is app UI theme - light or dark - is not linked to system. Please launch that feature so that I don't have to toggle dark mode explicitly when my device is on dark mode already.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "App Store",
+      "rating": 5,
+      "title": "Mangesh",
+      "text": "Excellent app! User-friendly interface, smooth performance, and easy to track investments. Makes investing in stocks and mutual funds simple and convenient. Highly recommended!",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "App Store",
+      "rating": 4,
+      "title": "IS GROWW APP SAFE INVESTMENT",
+      "text": "Today I came across news in google that Groww has done mutual funds scam to some client in Bengaluru upto 12 Lakh. So I am scared .",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "No customer care support",
+      "text": "customer care support is not helpful at all. You have to interact with chatbot which takes lot of time to respond and lags alot. I have asked to speak to customer care executive which took 30 min to connect.",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "App Store",
+      "rating": 2,
+      "title": "Poor performance and accuracy",
+      "text": "The app is slow and accurate. It is very slow. it is not showing real time data. Even if I refresh, go back and open again and close and open the app again also the problem is not sorted out. Pls upgrade the app’s speed and accuracy.",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "App Store",
+      "rating": 5,
+      "title": "Good",
+      "text": "Good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Data not updating in real time",
+      "text": "Mis match information",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-11-30",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Worst app ever",
+      "text": "I tired to change my account since my old account was inactive for several reasons but still groww did not help me to change my account and my money got stuck in it . Thridclass service",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-11-28",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "INR 50,000 gain sucked by Growth",
+      "text": "It’s best app to invest and never expect any return. I tried to withdraw my INR 50,000 but this app sucked it all up.",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-11-28",
+      "platform": "App Store",
+      "rating": 5,
+      "title": "Indicator",
+      "text": "Would it be possible for you guys to add SMART MONEY Concept Indicator. Loving the app. Thanks!",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-11-27",
+      "platform": "App Store",
+      "rating": 5,
+      "title": "Review",
+      "text": "Seamless and advanced",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-11-26",
+      "platform": "App Store",
+      "rating": 2,
+      "title": "Why is the interface so horrible on the iPad Air?",
+      "text": "Some took a copy of mobile and gave a button to enlarge and minimize",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-11-26",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Optimise for iPhone Duo",
+      "text": "Please update app hurry for iPhone Duo",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-11-25",
+      "platform": "App Store",
+      "rating": 2,
+      "title": "Lag in the live in chart & stock compared to positions tab",
+      "text": "I could see the price difference in position, stock & chart value the updated live value is not in sync between all these 3 tabs and live value taking time to reflect on stock & chart tabs which is misleading. can you please fix this issue, I am observing this behaviour since after the latest update.",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-11-25",
+      "platform": "App Store",
+      "rating": 3,
+      "title": "Good App",
+      "text": "Easy to do business.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-11-25",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Your trading Data shared to Opraters and you made loss",
+      "text": "If u trade on this app u surely made loss and your real time trading data shared to big players so you make loss and they can earn",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-11-25",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "App is very unintuituve",
+      "text": "Why do you want to put f&o and loan as a prominent tab in between stocks and mutual funds? Dirty tricks to have people unintentionally click on activate for f&o. Keep things simple and intuitive. App is getting very nonsensical",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-11-25",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Bakwas app h",
+      "text": "F&o me silver ka kam ka tha par detect jada paise kiye bar bar call karne par bhi jabab nahi de paye Uske liye mujhe court jana pada Koi or app use kariye Ye bakwas hai",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-11-24",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Worst app groww switch to dhan",
+      "text": "Worst app it updates the prices very late and also its options calculation are too much wrong even if the market is in my direction my loss is increasing. Please note its not the expiry day so the chances of theta decay is low. I am shifting to dhan.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-11-24",
+      "platform": "App Store",
+      "rating": 2,
+      "title": "Groww app is not optimised for ipad",
+      "text": "It is really disappointing to see that an app from a platform as large as Groww is still not optimized for the iPad. Please provide a proper iPad layout.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-11-24",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Not working app",
+      "text": "Kya app update kiya he. F&O position me trade dikh nai rha he aur loss ho gaya for iOS",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-11-23",
+      "platform": "App Store",
+      "rating": 4,
+      "title": "Option Chain",
+      "text": "Everything is up-to-date , app works the best from any other apps but option chain doesn't shows proper OI and Change in OI , if it starts showing that the App is 11/10 rating I also expect a reply for that , It will also provide a extra edge to Groww from many other Trading Apps",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-11-23",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Extremely Disappointing Service – Zero Accountability and Poor Customer Support!",
+      "text": "I am extremely disappointed with Groww, and unfortunately, this is not the first time I have experienced serious issues with this platform. My recent experience has completely shaken my trust in this app. I personally activated the F&O Lock feature to prevent myself from trading. Despite this, an order I attempted after activating the lock was apparently executed, and I later discovered an unexpected loss in my account. What is the purpose of providing a safety feature if customers cannot rely on it? I am still awaiting a proper explanation. What makes the situation even worse is Groww’s pathetic customer service. The waiting time to speak with a representative is ridiculously long, responses are painfully slow, and the solutions provided are often generic, ineffective, and completely disconnected from the actual problem. It genuinely feels as though customer complaints are not taken seriously. Customers are dealing with real money, not imaginary numbers on a screen. When financial losses and technical issues are involved, timely responses, accountability, and proper investigation should be the absolute minimum. I have experienced repeated problems, and instead of improving, the overall customer support experience continues to be frustrating. My advice to anyone considering Groww: Think twice before trusting your hard-earned money to a platform where resolving serious issues can be such a struggle. Groww needs to stop relying on repetitive responses and start taking genuine responsibility for customer concerns. Until there is a significant improvement in reliability, transparency, and customer support, I cannot recommend this app.",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-11-22",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Charts and trade stucked",
+      "text": "Today i faced issue that no charged were moving live they were stucked and needed reload and refresh from movement due to this i faced lossess in trade restarting and uninstalling also didn’t fixed this problem. Worst app",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-11-22",
+      "platform": "App Store",
+      "rating": 5,
+      "title": "Good app",
+      "text": "Good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-11-22",
+      "platform": "App Store",
+      "rating": 1,
+      "title": "Worst app",
+      "text": "App stoped updating for f&o trading Charts are not updating and prices also.",
+      "theme": "Unclassified"
+    },
     {
       "date": "2026-11-21",
       "platform": "App Store",
@@ -150,14 +406,6 @@
       "rating": 5,
       "title": "Notification Sound problem",
       "text": "Since the iOS 27 update on iPhone, the volume for all notifications has stopped working. This is causing a major problem.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "App Store",
-      "rating": 2,
-      "title": "Optimise for iPhone Duo",
-      "text": "Please update app hurry for iPhone Duo",
       "theme": "Unclassified"
     },
     {
@@ -991,14 +1239,6 @@
       "title": "UIUX 🔥",
       "text": "Love Finance",
       "theme": "Unclassified"
-    },
-    {
-      "date": "2026-10-08",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Portfolio Widgets",
-      "text": "Please introduce home screen widgets to track portfolio holdings, stock prices, and daily profit or loss. It would make Groww much more convenient and useful for investors!",
-      "theme": "App Stability"
     },
     {
       "date": "2026-10-08",
@@ -3833,439 +4073,15 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Padmavathi",
-      "text": "Very Informative",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Good for share market knowledge",
-      "text": "5 star",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Dharma",
-      "text": "Ok",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Very cool",
-      "text": "Much efficient",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 1,
-      "title": "App load time",
-      "text": "App load is taking mores than 30-40 seconds, please check",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Good apps to invest",
-      "text": "This is a good app to invest",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "UPS and down",
-      "text": "Very risky",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Platform",
-      "text": "Very nice platform",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Excellent application, very simple in use",
-      "text": "Hats off who’s developed such an easy user interface",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "So nice",
-      "text": "I am verry happy with grow",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Good",
-      "text": "Good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Excellent",
-      "text": "Expert to suggest no knowledge",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Good",
-      "text": "It’s good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Good app",
-      "text": "Great experience so far",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Good",
-      "text": "Easy handling",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "very happy",
-      "text": "very good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Great experience easy to understand",
-      "text": "One of the best trading aap I ever used",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Good",
-      "text": "V good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Better than its competitors",
-      "text": "Easy to use and understandable",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Great app",
-      "text": "Too good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Excellent",
-      "text": "Excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "GROWW",
-      "text": "Best broker of Indian stock market.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 4,
-      "title": "Very Simple",
-      "text": "Good app but need to improve in indicators",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Equity and mutual fund",
-      "text": "Excellent",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Supar app",
-      "text": "Supar app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Good",
-      "text": "Niche",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Very good",
-      "text": "5",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 5,
-      "title": "Excellent App",
-      "text": "Ekdum JHAKAAS app hain Groww 👍🏻",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-09-03",
-      "platform": "App Store",
-      "rating": 1,
-      "title": "Third class service",
-      "text": "5 din se jyada ho gye account opening process kiye huye abhi tak koyi update nhi h bakwas app",
-      "theme": "Customer Support"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good aaap for new learner and best for experience",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 4,
       "title": "",
-      "text": "good",
+      "text": "excellent 👍",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nicely done 👍👍👍👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "super",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Very worst experience on groow team account closer procedure very critical",
-      "theme": "Account & Security"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "accha he",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "outstanding work",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "BEST SERVICE",
-      "theme": "Customer Support"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "ezy to use",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "User friendly",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "all' the best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "charged me for Api without my consent ,i bought 1 month subscription but it auto renewed next month i didn't even had any balance and it showed me negative balance and even charged me interest on it. switched to zerodha now",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good performance",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "thanks a",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "so good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -4273,7 +4089,15 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Thank you",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -4281,1903 +4105,55 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-06",
       "platform": "Play Store",
-      "rating": 2,
+      "rating": 5,
       "title": "",
-      "text": "waise to ok hai but brokres bhut jyada hai",
+      "text": "nice",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-06",
       "platform": "Play Store",
-      "rating": 4,
+      "rating": 5,
       "title": "",
-      "text": "Helpfull APP",
+      "text": "nice 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "😎😎😎😎",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "it is really easy to invest through it the ui is so simple and the customer support is also great 👍",
       "theme": "Customer Support"
     },
     {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good app for investing one of the best in the industry and I have loved to their family.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "నున్డ్నునదండ్జ్ప్జ్జఫ్ఫ్బ్బఫ్",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Wonderful hasslefree",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "super",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very nice and useful",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "super",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "beginner friendly application easy to trade and easy to manage.",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "super to use",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "very good experience",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "sometimes glitched",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good and smooth",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Currently Winning",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good app all in one.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice trading app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "trust worthy app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very nice to Good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best aap",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "trust",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "👍🏻",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "easy to operate",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good brokerage bhi sahi hai",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "grow app me jab SL ORDER lagate hai us time target aur stoploss ek hi saath nahi aata hai. ye update aana chahiye.",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "very good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-22",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "so far good experience with normal trading....",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good information for growing investors",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "User friendly App for mutual fund and Long-term Investment.",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Paisa return mein kab aaega",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "verifine stock market",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "pls RE-KYC ko online kijiye......",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Very Useful App 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good 😊",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "ट्रेडिंग के लिए इससे बेहतर दूसरा कोई विकल्प नहीं है",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "helpful app",
-      "theme": "Customer Support"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "New, to SM, may be a good way to start",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "happly",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good experience",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "super app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "add dual chart at One place and edit chandelier Exit in treding view Chart",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good apps",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very excellent keep going",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "absolutely",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "yas",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "🫶🏻",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very nice ☺️🙂",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good morning",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good App",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "Trading terminal need to improve for trading",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "hi i have a demat ac in grow. this is my reference plz update pcr ratio at below strike so we can use pcr ratio at same time. at strike price. update and add thi",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good apps",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "ok",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "super 👍👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "❤️",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "everyday market prediction",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "बहुत ही अच्छा ग्रह के साथ अनुभवहै मेरा",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Behtar",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "happy with my returns",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "hau istanu",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good App For Trading",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Excellent.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good app for learning ❤️❤️❤️❤️",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good service",
-      "theme": "Customer Support"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best trading app 🙂🙂🙂🙂",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "bakwas broker h download mt krna pichle 2mahine se apna account re-activate krne ki request kr rha hu koi solution nhi mil Raha in future apke sath bhi aisa ho skta h aise me apki holding fas skti h",
-      "theme": "Account & Security"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "it's very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "ok",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "User friendly",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "mast che",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very nice App",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent and easy to use",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "decent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "ok",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good service & Application apdate",
-      "theme": "Customer Support"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "ok",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice and genuine app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best apps for investment, & easy to use tha app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "secure login",
-      "theme": "Account & Security"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "chala bagundhi",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 2,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good morning all mamber",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "kindly update soon to connect US STOCKS 😀. Make update in US STOCKS to buy in fraction, it will more introduce new user install groww and. grow",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good platform",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good one",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 3,
-      "title": "",
-      "text": "BCC771 xg jjb fee is not available in.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "wonderful",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Anile Kumae Rae",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "bohot paise khata hai land app broker yeh app koi bhi download na kre groww mere paise kat na to. teri maa ch**",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "date [NUMBER] my buy tred Auto square off without my permission , don't auto square off any third class reason. Saturday/Sunday wallet money not withdrawal available please do this withdrawal week off days",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-21",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "hi, my portfolio from 5 days visible amount and available amount is totally different approximately around one lakh above please fix this type of glitches so many times I have seen it and I'm totally confused customer have any complaint or suggestions please create the column in app next update that's easy for customer interaction to ur team",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "😡😡😡😡😡",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 3,
-      "title": "",
-      "text": "looks some issue in app. calculation is mismatched in mutual funds. checked 2 times in a day and display different amount. next day after updating the NAV total was mismatched again. please check and fix it.",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "trested and safe and secure website 😍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "lots of issues with this broker. not able to close f&O trade in last minute. and next day is expiry",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "brokerage jayada baki overall right Nice experience",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "worst app in an emergency there is no response today I have lost a lot of money in communities.",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "now I am liking it",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice for investment",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "vr nice 🙂",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Groww mutual funds is really good 💯",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "I will rate with broker very bad. do not used it. service not upto mark and when we call to customer we have to wait for more than 1 hours.",
-      "theme": "Customer Support"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "bakwas app , customer care is zero,order stucks.",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "chyti ya pa",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "groww is good platform",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "orders execution was delay... service not good, charges high...interface laging..",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 2,
-      "title": "",
-      "text": "I can't sorts stocks chronologically in terms of old to New listed companies",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "daily profit breakup in portfolio be more detailed",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Tomuch of gst charge when we withdraw from the groww app so I'm hate this thing should be clearify then it will be good",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "is app me koi guidance nahin Hai agr hai to help kijiye trader ko",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "this good plate form for tradding",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice work",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 3,
-      "title": "",
-      "text": "some scripts saved or searched if known are not showing in all Nifty in trending menu of daily live top by sub divisional price high in percentage, low, volume, 52 week high, 52 week low and all Nifty 50, nifty 100, midcap, small cap like wise.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 3,
-      "title": "",
-      "text": "brokerage plans not available for traders",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "third quality app ... I just downloaded it to see market position... and I also don't want to create account... but they force people to create account and ask for details .. and process is too long",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Please, guys, do not download the Groww app. The withdrawal process takes far too long. If someone needs their money urgently, they will have to wait a very long time just to get their own money back. That's why I strongly recommend not downloading this app. It also charges very high brokerage fees. It's a third-class app. If someone asks me to rate this app, I wouldn't even give it 0 stars because of such a terrible experience. Totally disappointing app!",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "Groww is undoubtedly a great app with an excellent user experience. However, the F&O lot purchase limit is a major drawback, as it restricts traders' flexibility. Other trading apps offer more freedom to buy lots as per their requirements. I request Groww to remove or increase this limit, allowing users to trade as many lots as they wish, subject to exchange regulations. Everything else is great!",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "Nice working 💪",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very useful",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "why groww hangs now",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "lovely 💐💐🚩",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Very Poor..Hidden Charges",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "meta ai can easily screenshot our orders in this app. We want screenshot protection in this app. IT IS SO BASIC REQUIREMENT.",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "super",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best hai par ab markiting down hai",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good 👍💯",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "acha h",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Totally fraud i haven't gained any penny from this software It is coded masterly for grabbing money Only India's financial ecosystem is totally fraud they always made services for only their own needs to fulfill money, not for others stay away.🚫",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Intraday BUY/SELL prablem.....",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Very Good User Interface, It is the best of the platform we have to trade in purchasing and selling.",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "loving you till [NUMBER]",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "if put order, order will not excuted..too much delay,too much service charges.......so many hidden charges....customer service wrost...they will respond after after death or mkt hours close.... go for zerodha(is best)",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Nice 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 3,
-      "title": "",
-      "text": "nice our kuch bol na ka halat na nhi hu",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "better",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "easy to operate",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good and simply app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "super",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "super",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "okay",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "it's very easy to understand",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best apps",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "I like grow , easy to understand and analysis",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "They increased the USD top up limit to $[NUMBER] even for hdfc bank and when asked they keep saying no.",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "why i cant use this app from out of country",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best of the Year",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 2,
-      "title": "",
-      "text": "2 kaudi ki frzi app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Nice 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "খুবভালো আমার খুব ভালো লাগে",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good work groww iam work this app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "clean UI but they play a dirty trick to scam new users/investors by not showing DP charges while selling a stock instead they just add a small text to check contract note for full charges which is most cases is very high as compared to charges shown in the charges summary when selling, it's one of there dark psychology gimmick to earn more as they know 90% of users won't bother about checking the contract note. [HANDLE] Team please take a note and update this",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good trading app 👍😃👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Very good app and easy to use and more functions than any other apps.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 3,
-      "title": "",
-      "text": "બ્રોકરેજ વધારે છે બાકી .....",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -6185,159 +4161,95 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "something went wrong error is coming fix it",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 4,
       "title": "",
-      "text": "good 👍",
+      "text": "some times app not working",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
-      "rating": 3,
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
       "title": "",
       "text": "good",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
-      "rating": 1,
+      "rating": 5,
       "title": "",
-      "text": "customer service is very bad.",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "veri nice 💯",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "achcha hai",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice very and helpful for stock market sip",
       "theme": "Customer Support"
     },
     {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "sells PII to third parties, getting spam calls after uninstalling",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
-      "text": "गुड",
-      "theme": "Unclassified"
+      "text": "good service",
+      "theme": "Customer Support"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
-      "text": "Try it !",
-      "theme": "Unclassified"
+      "text": "a really good app, no complaints for now. i really appreciate paper trading. i am glad after finding this.",
+      "theme": "Customer Support"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
-      "text": "very good APP COMPARE TO OTHERS",
+      "text": "excellent",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 2,
-      "title": "",
-      "text": "not trust for this broker",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Greatful",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good App.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "😋",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "App is very good for executions the order's and user interface is very easy to understand, Our fault is not understanding the market and buy the order with FOMO, and losing. Adding money and withdrawal also instantly done.",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Nil batta Sannata App",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good Best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "everything is fine app is amazing and simple for beginners too but the charges at exit of trade are high",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "User interface is fully understandable.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "I have had a good experience using the Groww app. The interface is simple, user-friendly, and easy to understand. Buying and selling stocks, tracking investments, and checking market updates are very convenient.",
-      "theme": "Order Execution"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -6345,63 +4257,23 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 1,
       "title": "",
-      "text": "don't use grow app no customer support, no call back support, I lost [NUMBER] rs my only simply they debit with out my concern, grow app is not safe for ur money",
-      "theme": "Customer Support"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "3rd class app pledge aur unpledge kabhi mat karna is app se bewakoof banate hai bolte kuch aur hai aur karte kuch aur ... inki team ko koi knowledge nahi hai aur kuch b bolte hai aur hota kuch aur hai",
+      "text": "bad",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
-      "text": "good",
+      "text": "best",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Very nice and Every Problem-solving",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "this good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good work",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -6409,7 +4281,15 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "thank",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -6417,15 +4297,135 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "Mutual fund future ke liye best ha",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
-      "text": "nice chart so good",
+      "text": "Market Leadership (Pros): Groww has become India’s #1 stockbroker in terms of active clients, surpassing Zerodha. It holds a massive market share, particularly among younger and first-time retail investors across Tier-2 and Tier-3 cities.",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "great",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "investing karna bhi life me ek alag hi anubhav deta hai aur Grow aap bhi ek achha sathi banke life ko uchhe paydan par pahuchane me sath deta hai....",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "Good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Nice App",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very good 👍😊",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 3,
+      "title": "",
+      "text": "it's good for Increase the view of style.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nifty",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "return money high",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "perfect",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -6433,23 +4433,111 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
-      "rating": 5,
+      "rating": 4,
       "title": "",
-      "text": "good 👍",
+      "text": "good",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
-      "text": "user friendly app in trading",
+      "text": "मराठी व हिंदी भाषा ॲप मध्ये ऍड करा धन्यवाद",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 3,
+      "title": "",
+      "text": "income",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best trading app ever",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "Earlier it was good because it has some smart features that I liked that were growth % of the stocks from which date you have added in your watchlist. but all the features have been removed. And groww app appearance size is not fitting in my mobile and I can't see the full details. adding family members features not showing brother and sister option too.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "works like champion",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "worst application I have ever seen after KYC also nothing has been changed as per pancard it's showing the wrong name and I tried to deactivate my account, the procedure is also worst please do not try this application and customer care is also worst 🙏",
+      "theme": "Account & Security"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very good app,good performens",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good 😊😊",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "not suree",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -6457,111 +4545,7 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "overall good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very easy",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "gud",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent 👍 👌 gowww",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "amazing aap for trading and sip.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "groww market bahut achha market hai",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very convenient",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Hi, Its a great platform to work on it. Really amazing experience. One thing I want to suggest. Kindly add inception date of Mutual fund in MF section, So that user can easily compare returns of Mutual funds since inception.",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very simple and transparent aap",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "This is to good 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -6569,7 +4553,7 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -6577,15 +4561,7 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "all options very easily",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -6593,647 +4569,15 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
-      "text": "Very very nice 🙂",
+      "text": "best app for life time",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good application",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Groww App is Very Best Trading Platform",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 3,
-      "title": "",
-      "text": "whatever we do on charts it doesn't get saved whether its drawing or theme, or anything. There's no chart auto sync and save. for both trading view and groww charts also charts tab is not there which is with fyers and dhan. for grow charts no candle theme is there these are very basic things to expect",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "🙂 nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very nice aplication",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Fraud app with high charges. never use this app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "you can trust",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "better",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "it is very good application groww",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "bahut hi achcha hai useful hai faltu ke charges bhi nahin katata hai aur customer ka support bhi achcha hai I love u group",
-      "theme": "Customer Support"
-    },
-    {
-      "date": "2026-11-20",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "bahut acha",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "ok good 💯",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "Please Provide Safe Exit Feature For Commodity Trading",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Fraud I have seen the difference in the Mutual fund invested amount. I noticed the figures have changed twice, my sip is going on and the invested figures amount is going down. invested through grow from more than 4 years.",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good app for trading and easy methods for under standimg",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "this app is not secure 🔐",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Super App",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "charges very high, actually profit amount also difference in our account, worst app.",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice application for trading",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "exilent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "They have a ridiculous team. They just can't collaborate with Tradingview from years. Very slow & foolish development team & management",
-      "theme": "App Stability"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "sui groww",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "👌🏼",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 2,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "favorites",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "I want to apply for USA IPOS\" please update groww app as soon as you can...",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice aap",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "best app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 3,
-      "title": "",
-      "text": "Good app for indian stocks, Worst for U.S stocks, should be 0 rating for US stocks. the time taken to add money is 3 to 5 days is insane. Atleast this should have been informed when activating the US stocks. Money gets deducted and not at all credited for 3+ days doesn't make sense and now it shows wait for 5 days. Need to take this seriously and resolve it soon. if not give some benefit for the 5 day delay.",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Simple,intuitive interface for tracking investments and mutual funds.Smooth experience for everyday use.",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "If we have to see the chart of any company, then in 5 minutes the chart gets so badly legged or stops working that we have to close the app and restart it again. Why don't you people update like this? For how long?",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Bast service groww",
-      "theme": "Customer Support"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "okay 👌",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "Grow become a Fraud platform I deposited 200 dollar in US stock 10s ago, but till showing Under prosess and the customers said it's complete by 2working days. so everybody please beware of this app",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "it's very good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very Good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "excellent",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good but ipo nhi lgta",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good for everyone",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good trading app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "Nice app",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "nice",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 4,
-      "title": "",
-      "text": "very nice aap",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "EXCELLENT",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "After a week app is refusing to open. tried multiple times reinstalling still it's not showing anything. How is can get the money back..?",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Best app for investing in stocks , f&o and mutual funds . transections are quick and charges are also too affordable. if i could get chance to rate more than 5 star then i would",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very good app for investment in stock and mutual fund 👌👌👌",
-      "theme": "Withdrawals & Funds"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 1,
-      "title": "",
-      "text": "They are overcharging people—the fees are the highest here. This app is poor quality, and the brokerage charges are the highest.",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "very nice 👍",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "it's to gud",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
-      "platform": "Play Store",
-      "rating": 5,
-      "title": "",
-      "text": "Good 💯😊",
-      "theme": "Unclassified"
-    },
-    {
-      "date": "2026-11-19",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -7241,15 +4585,31 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
-      "text": "Shaik Feroz good 👍 👌",
+      "text": "😍😍",
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "💫👍👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
@@ -7257,12 +4617,2660 @@
       "theme": "Unclassified"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best trading app india",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good App",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best investment app in india",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "mast 😚😚",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "one the most trustable and Indian app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good feed back and good returns too",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "perfect 👍👍👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "Don't use it. it is waste of time, waste of money. of you invest in anywhere through groww, I say you will lose your money. withdrawal is also lose your patience.",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "💞",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "super",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good aap",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
       "platform": "Play Store",
       "rating": 5,
       "title": "",
       "text": "good",
       "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "super app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "The App does not merge with my bank account even after repeated attempts. Message also sent to Groww. But no redponse on the Groww side. Very disappointing with their attitude.",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 3,
+      "title": "",
+      "text": "very high brokarage",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 2,
+      "title": "",
+      "text": "Earlier, the app had a feature where I could see all the publicly listed companies and track their share performance. But it's not there anymore.",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "outstanding",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "super sir",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "i started investing more. it's a investing and information distribution platform.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "this is best for bigginers",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "awesome, very easy to understand everything in the app and good interface of the app, also received every update quickly",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good 👍👍👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "wonderfull app nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best platform for mutual fund",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "my stock business app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "Family link account function not working properly.",
+      "theme": "Account & Security"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice jd",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "super",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good 😊😊",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "verry good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent experience with this platform compared to other trading platforms",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Feedback: \"If you are growing, you should also consider investing in the Groww app. It is a good platform to start investing, build financial discipline, and grow your wealth for the future.\"",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "family account switching is not working keep logout",
+      "theme": "Account & Security"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ossam",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "for trading",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice and easy",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "outstanding",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "awesome",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "the best app so nice so good appn",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "easy to use",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best mutual fund app",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best investment app💗",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "obsession",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "I need more learning",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good app but charges less please",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ye. ek achha app hai. jisme. hum aapna paisa sefe rakh sakte hai",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "I love you stock market so beautiful 5str reting",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Easy to use",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good aplication",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good app for investing",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "Search tab and watchlists for US Stocks isn't present like how there is for Indian stocks. Can you add these features too? Otherwise the app is doing well, be it for trading shares, MF and IPOs.",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 2,
+      "title": "",
+      "text": "groww must reduce f&o trading brokarage as 10 rs per trade... you charged 20..",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "user-friendly and easy-to-navigate app, making it particularly suitable for beginners. The interface is simple, intuitive, and not overly complicated, allowing users to understand and get started quickly. The overall experience is smooth and convenient. One of the best features is its stop-loss functionality, which is very easy to set up and manage. Overall, provides an excellent user experience with a strong focus on simplicity and ease of use.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "খুব ভালো লাগছে আমার এই অ্যাপটি ইউজ করে,",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good 😊",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Awesome 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good and simple",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "fantastic",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Groww ऐप का अनुभव काफी अच्छा और शानदार है। इसका इंटरफेस सरल, उपयोग में आसान और काफी सुविधाजनक है। शेयर मार्केट में निवेश के साथ-साथ Futures & Options (F&O) ट्रेडिंग के लिए भी यह एक अच्छा प्लेटफॉर्म है। ऑर्डर प्लेसमेंट, चार्ट और ट्रेडिंग से जुड़े फीचर्स को इस्तेमाल करना आसान है। खास बात यह है कि निवेश और ट्रेडिंग दोनों सुविधाएं एक ही ऐप पर मिल जाती हैं। उम्मीद है कि Groww भविष्य में अपने चार्टिंग सिस्टम, लाइव मार्केट डेटा, ऑर्डर एक्जीक्यूशन की स्पीड और F&O ट्रेडिंग फीचर्स को और बेहतर बनाएगा। कुल",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice Application",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "SUPER GROWW CHART , 915 IS ALSO BEST",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "i am happy 😊",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "U I very nice 🙂",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "bahut achha app he",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Best",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best app without hidden Charges. recommend to install 👍 subject to the market risk😄",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good idea",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "there option for Quick exit and SL and TG set but it not working all time, Scalping mode not showing SL and TG modification some time it s working some time, In the rush we have to go postion column set the SL and TG",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very useful",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "perfect 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Great 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good experience",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "it's good👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "Too many hidden and high charges now.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "सुरक्षित निवेश का अति उत्तम एप है। समय-समय पर उचित मार्गदर्शन और बेहतर रिटर्न की गारंटी है। मुझे भी शेयर मार्केट में जीरो से साइड हीरो बना दिया है।",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "nice app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good my you app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "okay good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "As I heard the reviews that it was beginner friendly app which is way easier to use comparing to other apps , this is the best one you can find...I recommend this app for anyone that's a newbie in trading",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "user friendly",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "v good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "సూపర్",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 2,
+      "title": "",
+      "text": "Good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "friendly user interface and easily get entry and exit with instant withdrawal.",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "okok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Best app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "don't use it High charge with poor customer service also deducted all the profits",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ultimate performance",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "VERY NICE APPLICATION",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good aap",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "it is the best app for investment",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 2,
+      "title": "",
+      "text": "speed slowed",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Groww app is clean, easy to navigate, and smooth for beginners. Finding stocks, checking market data, and placing orders feels straightforward without unnecessary clutter. A helpful platform for steady, long-term investing.",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "so easy nice app👌",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Best UI flow among Existing Platforms",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good experience",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "groww experience good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "super flatform",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good work",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 3,
+      "title": "",
+      "text": "very 😞😞😞😞😞😞",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 3,
+      "title": "",
+      "text": "good 👍🏻",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "this is waste app...profit giving 10 % loss giving 30% ...scam with profit..there is NO geniune trading...check with F & O trading",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "wow ek number app hey",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "so easy to operate",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Best app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "bahut badiya",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "great app for investment",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "always best",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "better than other pathform of trading I prefer to use this app great app ever",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good aplication",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Going good for demat account",
+      "theme": "Account & Security"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "👌👌👌👌👌",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "fast and smooth experience please add text",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "gud",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good application.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "nice work.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good app for investments",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "future helpfull",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "yeh app scam karchuka hai, savdhan rahe, court case har gaya hai. sab apna apna paisa withdraw karlo jaldi.",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "bad",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "मस्त application hai",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "😡",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "pl don't upload this app fake hai apke paise frozen kar denge aap paise apni withdrawal nahi kar sake meine Kiya hai [NUMBER] rs",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very good app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 2,
+      "title": "",
+      "text": "suddenly why did you change your policy I can't use my brother's account in my device??",
+      "theme": "Account & Security"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "great",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "usefull",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "1cr profit in a day",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "one good feature got deleted recently, in switch account section relationship like sister and brother got removed. Hope it got added in future.",
+      "theme": "Account & Security"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "fantastic 😊",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "awesome saving",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good and easy",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "amezing",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 3,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good and easily convenient",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "very nice app with good platform",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "ok good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "easy to invest and trade ☺️",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "great",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "I like it 😄",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "groww app is best.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "all best",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "it doesn't allow to take buy some options 😭",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "App Is Multifunctional .. Only Watch List is Small... Plz Increase the capacity of watch List... jst i am following from July ... For increase Watchlist Capacity.. but till now action.... other App giving 600 Per watch list",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "It's a nice experience to use and",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "wow",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "wow",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "I am not happy with customer support they says my account is activate in 24 hours but after 15 days of re kyc my account is show blocked",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "App updation failed in my android 16 version",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good easy",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "detailed view of shares purchased ,share quantity ,current market price,traded market price ,and percentage change is not available in single window update it in stocks dashboard.",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "bhai kabhi mat download karna jindagi barbad kar deta hai",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "Things were fine previously, but now I am facing an issue: I am unable to change my frozen bank account.",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "very bad app I'm don't recommend this app aapka pura rupees hold kar dega aap daily loss me jaoge or apna share sell nhi kar paoge faltu app repeat don't install this app court case karke amount nikaluga zero rating",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "I am unable to log in. The passcode screen is unresponsive. EDIT: Issue resolved. Groww support is quite prompt.",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 3,
+      "title": "",
+      "text": "Unable to Update the Application and app is very slow",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best aap",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 2,
+      "title": "",
+      "text": "Unable to add my brother account!!! why ?",
+      "theme": "Account & Security"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "never do intraday trades on such apps as charges very high brokerage on intraday trades and also very high auto square off charges almost impossible for small investors to turn into profit",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "app is good. but customer service is worst. taking 25 minutes to join to agent even didn't pick call as well I fill the form for offline occupation change. no response no intimation i called to grow team. said we are working on it. 1 years completed still working worst customer service",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "great app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best app and easy app🥰",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "App is very user friendly and love trading on it. But the only major issues with online platform is that because of any technical issue if we incurred any losses you refrain from giving refund for that",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Best app . Easy to use",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "accha app hai .but language hindi rahta to news aur stetment samajhne me aur aasani hota .",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 3,
+      "title": "",
+      "text": "Categorize notifications so we can turn off promotional notifications",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "stupid app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good 👍 groww",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "too many spam call",
+      "theme": "Customer Support"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "fraud app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "Groww chart really need some update.Everytime i open the chart need two three time refresh.the chart never load properly",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "bahut acha",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 2,
+      "title": "",
+      "text": "the groww interface is very bad i don't like it, groww interface..has to improve it please make it previously, and also profit doesn't show i hedge like total profit trade you did as calculator",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "মার্কেট চলাকালীন যখন কল অপশন অ্যাক্টিভিটি ইন ক্রিজেস বা পুট অপশন অ্যাক্টিভিটি ইনক্রিজ বলে ইনফর্মেশন গুলো দেওয়া হয় সেগুলো খুবই কার্যকরী ।",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "digital robbery",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "all time 👌",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "one of the worst trading app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "average",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good broker",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "Chat not correct",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 2,
+      "title": "",
+      "text": "The app experience has fallen. something isn't right.",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best app ever",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "one of the best app for investing no Account Mantnancr Charges isliye mujhe best laga",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "What I don't like:Some research tools are less advanced than specialist platforms. Brokerage and other applicable charges need to be checked. Investing still involves the possibility of losing money.",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "nice 🙂👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "net banking add money payment failing otp not triggered",
+      "theme": "Withdrawals & Funds"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best trade app",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good 👍",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good 👍😊 👍😊",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "easy to invest",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Best option for beginners 5 star",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "very Good app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "hey can u guys provide an separate app for windows please launch it guys in the browser it give delays",
+      "theme": "App Stability"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 1,
+      "title": "",
+      "text": "fraud krta h y coustomer k saath",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Good platform",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "best app",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 4,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "good",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "great",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "ok",
+      "theme": "Unclassified"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "excellent app for traders, investors...charts are awesome",
+      "theme": "Order Execution"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "Play Store",
+      "rating": 5,
+      "title": "",
+      "text": "Excellent app with good support",
+      "theme": "Customer Support"
     }
   ],
   "checks": {
